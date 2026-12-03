@@ -1,26 +1,107 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3A59,100:7AA2C8&height=200&section=header&text=noclueatthis&fontColor=ffffff&fontSize=48" width="100%" alt="Banner"> <div align="center"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1600&color=7AA2C8&center=true&vCenter=true&width=650&lines=%3E+Hi%2C+I%27m+noclueatthis_;%3E+I+run+NixOS...;%3E+Into+custom+ROMs+and+Android." alt="Animated intro"> <br>
 
-Show Image Show Image
+<p align="center">
+  <img src="./banner.png" width="100%" alt="noclueatthis banner">
+</p>
 
-Show Image
-
-</div>
-text
-~/workspace
-├── linux/
-│   └── nixos
-└── android/
-    └── custom-roms
 <div align="center">
 
-Show Image
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=75&pause=1600&color=7AA2C8&center=true&vCenter=true&repeat=true&width=650&height=42&lines=%3E+Welcome+to+my+workspace_;%3E+Running+NixOS...;%3E+Into+custom+ROMs+and+Android." alt="Animated Terminal">
 
-Show Image Show Image Show Image
+<br>
 
-Show Image
+![Android](https://img.shields.io/badge/Android-Custom_ROMs-7AA2C8?style=flat-square&labelColor=2E3A59&logo=android&logoColor=white)
+![Linux](https://img.shields.io/badge/NixOS-Daily_Driver-C9D6EA?style=flat-square&labelColor=2E3A59&logo=nixos&logoColor=white)
+![Open Source](https://img.shields.io/badge/Open_Source-Projects-7AA2C8?style=flat-square&labelColor=2E3A59&logo=github&logoColor=white)
 
-<img src="https://github-readme-stats.vercel.app/api?username=noclueatthis&show_icons=true&hide_border=true&bg_color=C9D6EA&title_color=2E3A59&text_color=2E3A59&icon_color=2E3A59" height="165" alt="GitHub stats"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=noclueatthis&layout=compact&hide_border=true&bg_color=C9D6EA&title_color=2E3A59&text_color=2E3A59" height="165" alt="Top languages">
+</div>
 
-GitHub
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3A59,100:7AA2C8&height=100&section=footer" width="100%" alt="Footer"> </div>
+<div align="center">
+
+![Interests](https://img.shields.io/badge/MY-INTERESTS-7AA2C8?style=for-the-badge&labelColor=2E3A59)
+
+*Things I'm into.*
+
+</div>
+
+### ❄️ NixOS
+
+My main system. I like Linux and setting it up my way.
+
+### ✦ Custom ROMs
+
+I'm into custom ROMs, Android and making a phone feel like your own.
+
+<br>
+
+<div align="center">
+
+![Development](https://img.shields.io/badge/CURRENTLY-EXPLORING-7AA2C8?style=for-the-badge&labelColor=2E3A59)
+
+*Learning something new, one step at a time.*
+
+</div>
+
+```text
+~/workspace
+│
+├── linux/
+│   └── nixos
+│
+└── android/
+    └── custom-roms
+```
+
+<br>
+
+<div align="center">
+
+![Tech Stack](https://img.shields.io/badge/TECH-STACK-7AA2C8?style=for-the-badge&labelColor=2E3A59)
+
+*Tools and technologies I use or study.*
+
+<br>
+
+![NixOS](https://img.shields.io/badge/NixOS-7AA2C8?style=for-the-badge&logo=nixos&logoColor=white)
+![Android](https://img.shields.io/badge/Android-2E3A59?style=for-the-badge&logo=android&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-7AA2C8?style=for-the-badge&logo=linux&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-2E3A59?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+<br>
+
+<div align="center">
+
+![Statistics](https://img.shields.io/badge/GITHUB-STATISTICS-7AA2C8?style=for-the-badge&labelColor=2E3A59)
+
+*My little corner of GitHub.*
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=noclueatthis&show_icons=true&hide_border=true&bg_color=C9D6EA&title_color=2E3A59&text_color=2E3A59&icon_color=7AA2C8&ring_color=7AA2C8" height="165" alt="GitHub Statistics">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=noclueatthis&layout=compact&hide_border=true&bg_color=C9D6EA&title_color=2E3A59&text_color=2E3A59" height="165" alt="Most Used Languages">
+
+</div>
+
+<br>
+
+<div align="center">
+
+![Connect](https://img.shields.io/badge/LET'S-CONNECT-7AA2C8?style=for-the-badge&labelColor=2E3A59)
+
+*Find my projects and follow my journey.*
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-noclueatthis-7AA2C8?style=for-the-badge&logo=github&logoColor=white&labelColor=2E3A59)](https://github.com/noclueatthis)
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=7AA2C8&height=2&section=footer" width="100%" alt="Divider">
+
+<sub>Made with curiosity and a little bit of snow. ❄️</sub>
+
+</div>
