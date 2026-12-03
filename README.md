@@ -83,26 +83,7 @@ Tools and technologies I use or study.
 
 </div>
 
-<br>
-
-<div align="center">
-
-![Statistics](https://img.shields.io/badge/GITHUB-STATISTICS-7AA2C8?style=for-the-badge&labelColor=2E3A59)
-
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=noclueatthis&show_icons=true&hide_border=true&bg_color=C9D6EA&title_color=2E3A59&text_color=2E3A59&icon_color=7AA2C8&ring_color=7AA2C8" height="165" alt="GitHub Statistics">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=noclueatthis&layout=compact&hide_border=true&bg_color=C9D6EA&title_color=2E3A59&text_color=2E3A59" height="165" alt="Most Used Languages">
-
-</div>
-
-<br>
-
-<div align="center">
-
-![Connect](https://img.shields.io/badge/LET'S-CONNECT-7AA2C8?style=for-the-badge&labelColor=2E3A59)
+<
 
 
 <br>
