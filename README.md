@@ -69,6 +69,7 @@ Niri setup for Noctalia v5, with Kitty, Fish and Fastfetch.
 
 ![Tech Stack](https://img.shields.io/badge/TECH-STACK-7AA2C8?style=for-the-badge&labelColor=2E3A59)
 
+Tools and technologies I use or study.
 
 <br>
 
