@@ -24,7 +24,7 @@
 
 </div>
 
-### ❄️ Niri + Noctalia Dotfiles
+###  Niri + Noctalia Dotfiles
 
 ![Stars](https://img.shields.io/github/stars/noclueatthis/niri-noctalia-dotfiles?style=flat-square&color=C9D6EA&labelColor=2E3A59)
 ![Type](https://img.shields.io/badge/TYPE-Rice-7AA2C8?style=flat-square&labelColor=2E3A59)
@@ -41,15 +41,6 @@ Niri setup with the Noctalia v4 shell, Kitty and Fastfetch.
 Niri setup for Noctalia v5, with Kitty, Fish and Fastfetch.
 
 [View repository →](https://github.com/noclueatthis/niri-noctalia-dotfiles-for-v5-)
-
-### ✧ Wallpapers
-
-![Stars](https://img.shields.io/github/stars/noclueatthis/wallpapers?style=flat-square&color=C9D6EA&labelColor=2E3A59)
-![Type](https://img.shields.io/badge/TYPE-Collection-7AA2C8?style=flat-square&labelColor=2E3A59)
-
-A wallpaper collection.
-
-[View repository →](https://github.com/noclueatthis/wallpapers)
 
 <br>
 
